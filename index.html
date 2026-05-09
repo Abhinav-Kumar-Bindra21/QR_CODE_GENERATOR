@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="./images/qrlogo.png" type="image/x-icon" />
+    <script src="script.js" defer></script>
+    <title>QR Code Generator</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-container">
+        <img src="./images/qrpng.png" alt="qr png" />
+        <div class="textContainer">
+          <h1>Generate QR Code</h1>
+          <p>Just in ones click</p>
+        </div>
+      </div>
+      <div class="right-container">
+        <div class="rt-mainContainer">
+          <h2>Enter Text or URL</h2>
+          <input type="text" placeholder="Text or URL" id="qrInput" />
+          <button id="generateBtn">Generate QR Code</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="qrPopup">
+      <h2>QR Generated</h2>
+      <img src="" alt="" id="qrImg" />
+      <button id="downloadBtn">Download QR</button>
+      <button id="closeBtn">Close</button>
+    </div>
+  </body>
+</html>

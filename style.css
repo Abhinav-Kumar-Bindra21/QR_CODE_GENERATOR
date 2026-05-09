@@ -1,0 +1,192 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --font: "Poppins", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.container {
+  height: 100vh;
+  width: 100vw;
+  background-image: url(./images/qrBg.jpg);
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-container,
+.right-container {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-container img {
+  width: 15%;
+  margin: 0 20px;
+}
+
+p {
+  font-family: var(--font);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+h1 {
+  font-family: var(--font);
+  margin-bottom: 4px;
+}
+
+.rt-mainContainer {
+  height: 200px;
+  width: 50%;
+  background-color: #fff;
+  box-shadow: 0 4px 8px black;
+  border-radius: 4px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.rt-mainContainer h2 {
+  font-family: var(--font);
+}
+
+#qrInput {
+  height: 40px;
+  width: 80%;
+  border: 1px solid black;
+  border-radius: 4px;
+  font-family: var(--font);
+  margin: 16px 0 24px;
+  padding: 8px;
+  font-size: 16px;
+  font-family: var(--font);
+}
+
+#generateBtn,
+#downloadBtn,
+#closeBtn {
+  height: 36px;
+  width: 85%;
+  background-color: black;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-family: var(--font);
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0, 3s;
+}
+
+#generateBtn:hover,
+#downloadBtn:hover,
+#closeBtn:hover {
+  transform: scale(1.01);
+}
+
+#qrPopup {
+  width: 300px;
+  height: 450px;
+  background-color: black;
+  position: absolute;
+  bottom: 60%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px #212121;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  opacity: 0;
+  transform: scale(0);
+  transition: transform 0.5s ease-in-out, opacity 0.5s, bottom 0.5s ease-in-out;
+}
+
+#qrPopup.show {
+  transform: scale(1);
+  opacity: 1;
+  bottom: 15%;
+}
+
+#qrImg {
+  width: 70%;
+  margin: 20px 0 25px;
+  border: 8px solid #fff;
+  border-radius: 4px;
+}
+
+#qrPopup h2 {
+  color: #fff;
+  font-family: var(--font);
+}
+
+#downloadBtn {
+  width: 70%;
+  background-color: #fff;
+  color: black;
+  margin: 4px 0;
+  font-weight: 600;
+}
+
+#closeBtn {
+  width: 70%;
+  margin: 4px 0;
+  border: 1px solid #fff;
+}
+
+/* making responsive to the webiste */
+
+/* Mobile view website */
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-container {
+    width: 100%;
+  }
+
+  .right-container {
+    width: 100%;
+    margin-top: 28px;
+  }
+
+  .rt-mainContainer {
+    width: 84%;
+  }
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: -4px;
+  }
+
+  #qrPopup {
+    width: 360px;
+  }
+}
+
+/* making respnsive at range 600 to 1000 */
+
+@media (min-width: 601px) and (max-width: 1000px) {
+  .rt-mainContainer {
+    width: 80%;
+  }
+}
